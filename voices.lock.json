@@ -1,0 +1,10 @@
+{
+  "assets/fa1.zip": [
+    "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-fa_IR-amir-medium.tar.bz2",
+    "74476c5191d07fd5b54019b5cf015653210aa5020f050085d5956dac97a51008"
+  ],
+  "assets/english1.zip": [
+    "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-ljspeech-medium.tar.bz2",
+    "f4c87ccc3051b41bc98afe7d62fcd8dffcec898546879ad2c3f5213d2574da61"
+  ]
+}

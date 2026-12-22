@@ -1,0 +1,46 @@
+{
+  "assets/en015.zip": [
+    "https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip",
+    "30f26242c4eb449f948e42cb302dd7a686cb29a3423a8367f99ff41780942498"
+  ],
+  "assets/fa042.zip": [
+    "https://alphacephei.com/vosk/models/vosk-model-small-fa-0.42.zip",
+    "977cb5faa538f3a835ccfd35f5f6d8284b5c450b89c700b9bd4736b66536ad46"
+  ],
+  "assets/check.pcm": [
+    "https://raw.githubusercontent.com/alphacep/vosk-api/master/python/example/test.wav",
+    "80d81ac05c268dbe555b41138a0e6b068504429bad28133636903ee654bebfc8"
+  ],
+  "assets/vazir.ttf": [
+    "https://raw.githubusercontent.com/rastikerdar/vazirmatn/master/fonts/ttf/Vazirmatn-Medium.ttf",
+    "b986623e4ddef10755e04be39f8ea7bcb1dc08bfe8dd0aa6af395736f256ad4a"
+  ],
+  "deps/ocr.aar": [
+    "https://jitpack.io/com/github/adaptech-cz/Tesseract4Android/tesseract4android/4.8.0/tesseract4android-4.8.0.aar",
+    "5bcff63c12baf46bfad9776292c93df62421cec3fe52eb62f03202f49bda8c34"
+  ],
+  "deps/vosk.aar": [
+    "https://repo.maven.apache.org/maven2/com/alphacephei/vosk-android/0.3.75/vosk-android-0.3.75.aar",
+    "ab2f8b91ac8051561aa325546b35fed9a68b36b8121bac5c6fb927525c4adfad"
+  ],
+  "deps/jna.aar": [
+    "https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.18.1/jna-5.18.1.aar",
+    "7f053e3ec99e14dd71259c82c1c8a02738d64a13c31226b2acc170f3060951e0"
+  ],
+  "assets/eng.traineddata": [
+    "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/eng.traineddata",
+    "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+  ],
+  "assets/fas.traineddata": [
+    "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/fas.traineddata",
+    "db1c0a91208aff00d3cf1ed2c1d23f76419afd5f024688b4f71adc3f2ce4a505"
+  ],
+  "deps/sherpa.aar": [
+    "https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.12.14/sherpa-onnx-1.12.14.aar",
+    "5a629a899888cb2760e245d9d5340858b15591aee7fa13644cf57199ff2829b9"
+  ],
+  "deps/kotlin.jar": [
+    "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.0.21/kotlin-stdlib-2.0.21.jar",
+    "f31cc53f105a7e48c093683bbd5437561d1233920513774b470805641bedbc09"
+  ]
+}

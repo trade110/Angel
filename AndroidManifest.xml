@@ -1,0 +1,21 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="ai.fereshteh" android:versionCode="10" android:versionName="0.10">
+<uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+<uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30"/>
+<uses-permission android:name="android.permission.WAKE_LOCK"/>
+<uses-permission android:name="android.permission.CAMERA"/>
+<uses-feature android:name="android.hardware.camera" android:required="false"/>
+<uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+<uses-permission android:name="android.permission.RECORD_AUDIO"/>
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+<uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+<queries><package android:name="com.google.android.tts"/><package android:name="com.google.android.apps.translate"/><intent><action android:name="android.speech.RecognitionService"/></intent><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>
+<application android:networkSecurityConfig="@xml/network" android:label="Angel • فرشته ۰٫۱۰" android:allowBackup="false" android:usesCleartextTraffic="false" android:icon="@drawable/wing" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:supportsRtl="true">
+<activity android:name=".Main" android:exported="true" android:windowSoftInputMode="adjustResize"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+<service android:name=".Captions" android:foregroundServiceType="mediaProjection" android:exported="false"/>
+<service android:name=".Talk" android:foregroundServiceType="microphone|mediaPlayback" android:exported="false"/>
+<provider android:name=".Shot" android:authorities="ai.fereshteh.personal.shot" android:exported="false" android:grantUriPermissions="true"/></application></manifest>

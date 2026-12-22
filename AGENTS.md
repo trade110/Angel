@@ -1,0 +1,4 @@
+# Maintaining Angel
+Work only in this independent project. Keep the remote private unless the owner explicitly asks to publish it. Never mix the website or call-center repositories into this project.
+For every subsequent Angel update, check remote visibility, inspect current changes, update the English and Persian documentation, CHANGELOG and test notes, run relevant checks and commit the code and documentation together. Push to the private Angel remote only when available and verify the resulting commit. Report any unpushed changes. Do not infer release permission from a request for a test build.
+Keep all signing material, secrets, subscriber data and test recordings out of Git. Store only approved public sample assets or their integrity-checked download instructions. Keep application IDs and signing identities stable within each test track.

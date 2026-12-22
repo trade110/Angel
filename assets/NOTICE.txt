@@ -1,0 +1,16 @@
+Tesseract4Android 4.8.0, Adaptech, Apache License 2.0
+https://github.com/adaptech-cz/Tesseract4Android
+Tesseract OCR and tessdata_fast (eng and fas), Apache License 2.0
+https://github.com/tesseract-ocr/tessdata_fast
+Vazirmatn font distributed under SIL Open Font License 1.1.
+Vosk Android 0.3.75 and Vosk small models en-us-0.15, fa-0.42, Alpha Cephei Inc., Apache License 2.0 https://alphacephei.com/vosk/models
+JNA Android 5.18.1 distributed under the Apache License 2.0 option https://github.com/java-native-access/jna
+Sample audio PCM from https://github.com/alphacep/vosk-api/blob/master/python/example/test.wav (Vosk API, Apache 2.0).
+Sherpa-ONNX Android 1.12.14, Apache 2.0 https://github.com/k2-fsa/sherpa-onnx
+ONNX Runtime, MIT https://github.com/microsoft/onnxruntime
+Kotlin stdlib 2.0.21, Apache 2.0 https://github.com/JetBrains/kotlin
+Persian Piper Amir medium model, CC0 dataset per bundled MODEL_CARD
+https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-fa_IR-amir-medium.tar.bz2
+eSpeak NG data and phonemizer, GPLv3+ https://github.com/espeak-ng/espeak-ng
+English prompt recordings synthesized from en_US-ljspeech-medium, public domain LJ Speech dataset.
+English offline fallback model and card from https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-en_US-ljspeech-medium.tar.bz2

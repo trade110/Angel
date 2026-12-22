@@ -41,7 +41,7 @@ Install the personal test APK alongside version 0.4. The new app has a separate 
 | Backup | User-selected JSON file | Storage picker, optionally Drive |
 
 ## Reproduce the build
-Use Linux, JDK 21, unzip, zip, Android platform 35 and Build Tools 35.0.0. The personal and subscriber packages target SDK 34 and have minimum SDK 26. Set the variables below to installed files. Use the full archive including the voice pack and recorded assets. The bootstrap script verifies the downloadable dependencies. The full source archive already contains these files.
+Use Linux, JDK 21, unzip, zip, Android platform 35 and Build Tools 35.0.0. The personal and subscriber packages target SDK 34 and have minimum SDK 26. Set the variables below to installed files. From GitHub, restore the voice models and other dependencies using the first command below. The first download requires network access. The bootstrap script verifies the downloadable dependencies. The full source archive already contains these files.
 
 ```sh
 python3 fetch_assets.py

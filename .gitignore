@@ -1,0 +1,9 @@
+out/
+*.jks
+*.keystore
+*.apk
+*.idsig
+*.sqlite3*
+.env*
+__pycache__/
+.venv/
